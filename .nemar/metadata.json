@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sung Chan Jun": {
+      "orcid": "0000-0001-5357-4436"
+    },
+    "Kyungho Won": {
+      "orcid": "0000-0002-5707-0304"
+    },
+    "Moonyoung Kwon": {},
+    "Minkyu Ahn": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.17701079.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001642",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001642",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41597-022-01509-w",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG Dataset for RSVP and P300 Speller Brain-Computer Interfaces",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "180 MB (14 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw 32-channel EEG recorded at 512 Hz during rapid serial visual presentation (RSVP) and P300 speller brain-computer interface tasks, with calibration and test sessions and eyes-open and eyes-closed rest. This BIDS item contains a single participant (s04) from a larger study of 55 participants. Target and nontarget event markers are included. Data are converted to BrainVision format without filtering, re-referencing, or resampling.",
+  "methods_description": "EEG was acquired with 32 channels at 512 Hz during RSVP and P300 speller tasks (calibration/train and test) and eyes-open/eyes-closed rest. Continuous signal arrays from the source MATLAB file were converted to float32 BrainVision files in microvolts. Event markers encode target (1) and nontarget (2) sample onsets. No filtering, re-referencing, epoching, or resampling was applied.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "P300 speller"
+    },
+    {
+      "term": "RSVP"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
+  "source_hash": "13e702b19564be78dbff4c6f4cbfd489f3c7ab4e26d90e5ca0f6cd91ceda4811"
+}
