@@ -1,0 +1,18 @@
+{
+  "TaskName": "p300speller",
+  "SamplingFrequency": 512.0,
+  "PowerLineFrequency": 60,
+  "EEGReference": "n/a",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 228.75,
+  "SoftwareFilters": "n/a",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "EEGPlacementScheme": "10-20"
+}

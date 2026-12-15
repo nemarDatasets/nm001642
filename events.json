@@ -1,0 +1,15 @@
+{
+  "trial_type": {
+    "Description": "Source target marker classification",
+    "Levels": {
+      "target": "Source code 1",
+      "nontarget": "Source code 2"
+    }
+  },
+  "value": {
+    "Description": "Original markers_target code"
+  },
+  "sample": {
+    "Description": "Zero-based sample index"
+  }
+}
