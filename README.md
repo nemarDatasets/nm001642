@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001642-blue)](https://doi.org/10.82901/nemar.nm001642)
+
 # EEG Dataset for RSVP and P300 Speller Brain-Computer Interfaces
 
 Raw EEG from the single-participant Figshare item, covering RSVP, P300 speller calibration and testing, and eyes-open/eyes-closed rest.
